@@ -1,0 +1,20 @@
+
+#readmeonlineApiAct input[hidden] {
+	display:none
+}
+
+#readmeonlineApiAct label {
+	font-weight:normal;
+	padding:5px 10px;
+}
+
+.help {
+	font-size:11px;
+	display:block;
+	font-style:italic;
+	color:#DDD;
+}
+
+.activated {
+	background:#FFCACB
+}
